@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Моя Крутая Лаборатория RGB</title>
+    <style>
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            font-family: sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px;
+        }
+        h1 {
+            color: rgb(211, 211, 225);
+            text-shadow: 0 0 10px rgba(211, 211, 225, 0.5);
+            margin-bottom: 30px;
+        }
+        .palette {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .color-card {
+            width: 200px;
+            height: 280px;
+            border-radius: 15px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 20px;
+            box-sizing: border-box;
+            font-weight: bold;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+            transition: transform 0.2s;
+        }
+        .color-card:hover {
+            transform: scale(1.05);
+        }
+        .purp {
+            background-color: rgb(200, 54, 211);
+            box-shadow: 0 0 20px rgba(200, 54, 211, 0.6);
+        }
+        .sunset {
+            background-color: rgb(224, 128, 75);
+            box-shadow: 0 0 20px rgba(224, 128, 75, 0.6);
+        }
+        .pink-neon {
+            background-color: rgb(255, 164, 255);
+            box-shadow: 0 0 20px rgba(255, 164, 255, 0.6);
+            color: #000;
+            text-shadow: none;
+        }
+        .mint {
+            background-color: rgb(129, 176, 157);
+            box-shadow: 0 0 20px rgba(129, 176, 157, 0.6);
+            color: #000;
+            text-shadow: none;
+        }
+        span {
+            font-size: 14px;
+            opacity: 0.9;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Моя Крутая Лаборатория RGB</h1>
+    <div class="palette">
+        <div class="color-card purp">
+            Королевский Пурпур
+            <span>RGB: 200, 54, 211</span>
+            <span>HEX: #C836D3</span>
+        </div>
+        <div class="color-card sunset">
+            Янтарный Закат
+            <span>RGB: 224, 128, 75</span>
+            <span>HEX: #E0804B</span>
+        </div>
+        <div class="color-card pink-neon">
+            Зефирный Неон
+            <span>RGB: 255, 164, 255</span>
+            <span>HEX: #FFA4FF</span>
+        </div>
+        <div class="color-card mint">
+            Крутая Мята
+            <span>RGB: 129, 176, 157</span>
+            <span>HEX: #81B09D</span>
+        </div>
+    </div>
+</body>
+</html>
